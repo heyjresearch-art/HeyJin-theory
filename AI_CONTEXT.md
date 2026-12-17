@@ -12,6 +12,14 @@ Core reasoning direction:
 
 ---
 
+## Light and Matter: Shared Open Phase, Different Continuation
+
+In the proposed model, both light and matter unfold spatially during an open phase interval of span π. After that interval, light continues its open progression, while matter enters a closed transition before the next open interval. For matter, spatial unfolding during an open interval is distinct from motion of its center: the center can remain stationary while the wave structure spreads. Here π is a span on the phase coordinate, not an elapsed time.
+
+See [the research note](research-notes/2026-11-05-temporal-phase-reversal-and-spherical-localization.md#3-light-and-matter-common-spatial-wave-different-temporal-phase-organization) and [Spherical Extension of Phase Unfolding](https://doi.org/10.5281/zenodo.24248600).
+
+---
+
 ## Epistemic Principle: Observation as Multiple Projections
 
 HeyJin Theory distinguishes between an observed result and the underlying structure that produces it.
