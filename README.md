@@ -79,14 +79,20 @@ Examines whether discrete electric-charge ratios can emerge from directional con
 ### 8. Spherical Extension of Phase Unfolding: Geometric Structures of Spacetime, Light, and Matter
 
 **J. San Park, 2026**  
-**Zenodo Concept DOI:** [10.5281/zenodo.24248600](https://doi.org/10.5281/zenodo.24248600)
+**Zenodo Concept DOI:** [10.5281/zenodo.24248600](https://doi.org/10.5281/zenodo.24248600)  
+**Published version 1.0 (2026-11-15):** [10.5281/zenodo.24248601](https://doi.org/10.5281/zenodo.24248601)
 
-Extends the circular-to-hyperbolic phase-unfolding geometry into a spherical representation, distinguishing the continuous unfolding of the background from the phase structures described within it. In the proposed model, both light and matter unfold spatially during an open phase interval of span π. After that interval, light continues its open progression, while matter enters a closed transition and repeats the sequence **Open (π) → Closed (π) → Open (−π) → Closed (π)**. Spatial unfolding during the open interval is distinct from motion of the structure’s center. See the [light–matter comparison in the research note](research-notes/2026-11-05-temporal-phase-reversal-and-spherical-localization.md#3-light-and-matter-common-spatial-wave-different-temporal-phase-organization).
+This paper connects three structures through a common phase geometry: the continuously unfolding spherical background, the continuously open propagation of light, and the recurrent open–closed phase structure of matter.
 
-**Main results and hypotheses.**
-- **Geometry and relativity (§2).** The circular phase coordinate θ is a scale for labeling points, not elapsed time. The mapping (cos θ, sin θ) → (sec θ, tan θ) gives a unit hyperbola; the corresponding hyperbolic coordinate φ has a different spacing. The same construction, extended across all radial directions, gives a spherical background representation. The normalized hyperbolic relations match established special-relativistic relations; that match alone does not establish a physical mechanism.
-- **Background, light, and matter (§§3–4.1).** The background unfolds continuously. Within it, light retains a closed spatial phase while its temporal unfolding continues; matter alternates between open and closed temporal-phase intervals. Its outward and inward unfolding is internal to the structure and is separate from the relative motion of its center.
-- **Microscopic scale and open questions (§4).** The paper uses the electron’s Compton half-wavelength as a reference and enlarges its model unfolding length to one light-year in a thought experiment. The model does not yet derive detection probabilities from spatial unfolding. Its proposed links to time dilation, gravity, and charge require independent quantitative tests.
+**Unit Circle → Hyperbolic Path → Spherical Background → Light and Matter**
+
+- **Circle to sphere (§2).** Each circular phase coordinate θ generates a hyperbolic point (sec θ, tan θ). The same construction can be extended in every radial direction. Time and space unfold together in this representation, and the normalized temporal–spatial components correspond to the invariant relations of special relativity. The distance of the hyperbolic point from the origin is R = √(sec² θ + tan² θ), distinct from the construction triangle's hypotenuse sec θ and the cross-section radius |tan θ|.
+- **Light and matter (§3).** Both share a spatial phase structure that unfolds during an open interval of span π. Light retains its closed rotational spatial relation while continuing along an open temporal direction. Matter re-closes and repeats **Open (π) → Closed (π) → Open (−π) → Closed (π)**. The reversal concerns the internal unfolding component, not the advance of background time. The spatial spreading and return of a matter structure are separate from the motion of its center.
+- **Compton scale and recurrent closure (§4).** The electron's Compton half-wavelength sets the model's open-interval length. A one-light-year thought experiment makes the same outward–closure–inward–reclosure sequence easier to visualize. Different phase repetition rates connect the model to mass and motivate questions about cumulative closed transitions, time dilation, gravitation, and directional relations retained through reclosure (the charge-ratio study in Paper 7).
+
+**Research scope.** The circle–hyperbola identities and normalized relativistic correspondence are mathematical results. The model of light and matter develops a geometric interpretation of those relations. The conditional closed-interval estimate and proposed physical connections require independent quantitative verification; detection probabilities and particle dynamics are not derived here.
+
+See the [development note](research-notes/2026-11-05-temporal-phase-reversal-and-spherical-localization.md#10-connection-to-the-published-spherical-extension-2026-11-15) for the transition from the initial working model to the published paper.
 
 
 ---
@@ -177,9 +183,9 @@ Re-expresses the same hyperbola `(tan θ, sec θ)` as a continuous polar path `R
 
 ## Current Structural Research State
 
-### Current working note — temporal phase reversal and localized matter (2026-11-05)
+### Development path — from temporal-phase reversal to spherical extension (2026-11-05–15)
 
-[Temporal Phase Reversal and the Localized Structure of Matter](research-notes/2026-11-05-temporal-phase-reversal-and-spherical-localization.md) records a candidate three-dimensional phase structure in which time advances continuously while matter's internal temporal-phase orientation reverses across proposed closed transition gaps. It distinguishes the established wave/phase identities, the open-interval accounting model, and unresolved links to spatial localization and gravity. This is a working hypothesis, not an established particle model.
+[Temporal Phase Reversal and the Localized Structure of Matter](research-notes/2026-11-05-temporal-phase-reversal-and-spherical-localization.md) records the initial open–closed model. The [published spherical extension](https://doi.org/10.5281/zenodo.24248601) develops the geometric background and the light–matter comparison, clarifies the internal unfolding reversal, and refines the Compton-scale calculation. The earlier note is retained as a record of how the model developed.
 
 
 The current framework also distinguishes two structural levels at which the same phase concept is examined. The first is the unfolding of the background phase structure itself from a closed circular representation into an open hyperbolic structure. The second is the development of phase structures within a background in which a common progression, direction, and sequential order are already established.
@@ -203,13 +209,13 @@ and, when the full connected phase path is followed,
 **2π → Reversed Structural Orientation**  
 **4π → Full Structural Recovery**
 
-The latest charge-structure study extends this framework by following the directional information that remains after unfolding. Three phase components generate a discrete directional configuration space, and re-closure is examined as the condition under which those directional relations can persist as stable structures. This adds the research sequence
+The charge-structure study (Paper 7) extends this framework by following the directional information that remains after unfolding. Three phase components generate a discrete directional configuration space, and re-closure is examined as the condition under which those directional relations can persist as stable structures. This adds the research sequence
 
 **Phase Unfolding → Directional Configuration → Discrete Charge Ratios → Positional Closure → Composite Formation → Remaining Directional Organization**
 
 with normalized values **−1, −2/3, −1/3, 0, +1/3, +2/3, +1**. The current analysis distinguishes positional stability from complete directional cancellation: a shared closure may stabilize a composite while outer closed regions retain directional organization. Geometric multiplicity remains distinct from physical formation probability.
 
-These relations are treated as a current research state rather than a final conclusion. The framework is intended to evolve as mathematical checks, physical comparisons, and new structural questions modify or refine the interpretation.
+The spherical extension (Paper 8) brings these lines of research together: a background whose temporal and spatial components unfold together, light whose temporal unfolding remains open, and matter whose internal phase returns through recurrent closure. These relations define the current geometric research model. The framework is intended to evolve as mathematical checks, physical comparisons, and new structural questions modify or refine the interpretation.
 
 ---
 

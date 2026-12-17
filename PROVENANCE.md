@@ -95,6 +95,19 @@ The repository history and the following research records provide primary refere
 3. **J. San Park**, *Multidimensional Data Interpretation Using a Multi-Axis Time-State Representation*, Zenodo, 2026. DOI: `10.5281/zenodo.20797965`
 4. **J. San Park**, *Geometric Relations between Relative Phase Difference and Hyperbolic Geometry in Special Relativity*, Zenodo, 2026. DOI: `10.5281/zenodo.21850131`
 
+5. **J. San Park**, *A Relative-Phase Unfolding Representation of General Relativity: The Schwarzschild Case*, Zenodo, 2026. DOI: `10.5281/zenodo.21903644`
+6. **J. San Park**, *Three-Phase Geometry and Phase Unfolding: Connections to Relativity and Quantum Mechanics*, Zenodo, 2026. DOI: `10.5281/zenodo.21962226`
+7. **J. San Park**, *Phase Directions after Unfolding and the Emergence of Discrete Charge Ratios*, Zenodo, 2026. DOI: `10.5281/zenodo.22127760`
+8. **J. San Park**, *Spherical Extension of Phase Unfolding: Geometric Structures of Spacetime, Light, and Matter*, Zenodo, 2026. Concept DOI: `10.5281/zenodo.24248600`; version 1.0 (2026-11-15): `10.5281/zenodo.24248601`.
+
+### Development of the spherical extension
+
+**Origin:** circular-to-hyperbolic geometry and its relativistic correspondence (Papers 1–5), open–closed three-phase geometry (Paper 6), and the directional configuration model (Paper 7).
+
+**Transformation:** the [2026-11-05 research note](research-notes/2026-11-05-temporal-phase-reversal-and-spherical-localization.md) explored whether recurrent internal unfolding reversal could maintain a localized structure while background time continues forward. Its initial numerical estimate used the reduced Compton length. Paper 8 extends the geometry to spherical configurations, distinguishes center movement from internal spreading and return, and changes the reference radius to the Compton half-wavelength while explicitly retaining the assumption behind the closed-interval estimate.
+
+**New structure:** the published spherical background and light–matter phase comparison (Paper 8). The [historical calculation and published convention](research-notes/2026-11-05-temporal-phase-reversal-and-spherical-localization.md#10-connection-to-the-published-spherical-extension-2026-11-15) are retained together so later readers can trace the change.
+
 Later papers, figures, repository commits, and explicitly marked revisions can extend this provenance chain.
 
 ---

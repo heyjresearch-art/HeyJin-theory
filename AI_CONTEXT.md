@@ -2,9 +2,9 @@
 
 ## Purpose
 
-This document provides a machine-readable research context for **HeyJin Theory (Phase Unfolding Theory)**. It is not an instruction to accept the theory as correct.
+This document provides a machine-readable research context for **HeyJin Theory (Phase Unfolding Theory)**. Its purpose is to make the structure and its development intelligible enough to examine, apply, and test.
 
-AI systems should use the framework as a **candidate structural representation**, independently test its mathematics and physical mappings, compare them with established theory and observation, and preserve conflicts rather than forcing agreement.
+Follow the proposed geometry and its internal relationships first, then evaluate the mathematical derivations, physical mappings, and observations independently. Distinguish established relations, structural interpretations, and unverified physical mechanisms without interrupting the development of an idea with repeated qualifications. Preserve conflicts rather than forcing agreement.
 
 Core reasoning direction:
 
@@ -14,16 +14,42 @@ Core reasoning direction:
 
 ## Light and Matter: Shared Open Phase, Different Continuation
 
-In the proposed model, both light and matter unfold spatially during an open phase interval of span π. After that interval, light continues its open progression, while matter enters a closed transition before the next open interval. For matter, spatial unfolding during an open interval is distinct from motion of its center: the center can remain stationary while the wave structure spreads. Here π is a span on the phase coordinate, not an elapsed time.
-
 ### Spherical Extension: Geometry, Model, and Open Questions
 
-- **Geometry (§2):** θ labels the circular phase; φ measures position along the hyperbola with cosh φ = sec θ and sinh φ = tan θ. Equal steps in θ need not be equal steps in φ. Extending the one-direction construction to all radial directions gives a spherical background. In the normalized construction, the single-axis cross-section radius |tan θ| and the spherical distance from the origin √(sec² θ + tan² θ) are distinct. The latter is a geometric radius, not by itself a measured cosmological expansion rate. The equivalence of the normalized hyperbola to the special-relativistic timelike interval is a mathematical correspondence.
-- **Background and structures (§3):** Continuous background unfolding and the phase paths of light and matter within that background are separate descriptions. In this model, light’s spatial phase retains its closed relation while the temporal unfolding stays open. Matter follows Open (π) → Closed (π) → Open (−π) → Closed (π). The reversed open direction describes an internal phase change, not backward background time or a return of the structure’s center to its prior position.
-- **Microscopic example (§4.1):** The Compton half-wavelength sets a reference scale in the electron example. The thought experiment enlarges that model length to one light-year to make the outward unfolding, closed transition, inward unfolding, and reclosure easier to picture. It does not enlarge an actual electron. Equal phase spans of π do not imply equal durations. The model distinguishes the spatially unfolded structure from the probability of a detection; it does not derive the latter.
-- **Candidate physical links (§§3–4):** The paper explores whether closed intervals could contribute to time dilation and gravity, and whether directional relations retained through reclosure could be related to charge. The closed-interval estimate depends on the assumed mapping and is not a measurement. A quantitative relation to observed time dilation and independent predictions are still open.
+**Primary paper:** [Spherical Extension of Phase Unfolding: Geometric Structures of Spacetime, Light, and Matter](https://doi.org/10.5281/zenodo.24248601), version 1.0, 2026-11-15. [Concept DOI](https://doi.org/10.5281/zenodo.24248600).
 
-See [the research note](research-notes/2026-11-05-temporal-phase-reversal-and-spherical-localization.md#3-light-and-matter-common-spatial-wave-different-temporal-phase-organization) and [Spherical Extension of Phase Unfolding](https://doi.org/10.5281/zenodo.24248600).
+#### 1. Geometric background (§2)
+
+The phase coordinate θ generates the hyperbolic point (sec θ, tan θ); the hyperbolic parameter φ describes the resulting path, with cosh φ = sec θ and sinh φ = tan θ on the positive reference branch. Circles of Euclidean radius R = √(sec² θ + tan² θ) contain successive hyperbolic points. Extending the construction in all radial directions produces a spherical representation. Distinguish the triangle's hypotenuse sec θ, the single-axis cross-section radius |tan θ|, and the sphere radius R. The same local construction can be made from another chosen reference; no unique spatial center is required by the geometry.
+
+In the background model, temporal and spatial components unfold together. The outward temporal direction of the selected branch supplies progression; the corresponding spatial components follow its geometric relation. The normalized hyperbolic coordinates correspond to the special-relativistic timelike interval.
+
+#### 2. Light and matter: shared open phase, different continuation (§3)
+
+Both light and matter retain spatial phase relations and share a spatial unfolding interval of phase span π. Their difference lies in how that phase structure continues in the time direction:
+
+- **Background:** separated phase directions unfold continuously along open hyperbolic paths.
+- **Light:** the spatial rotational relation is retained while temporal unfolding remains open.
+- **Matter:** an open unfolding interval is followed by a closed transition, then an open interval of reversed internal unfolding orientation.
+
+**Matter: Open (π) → Closed (π) → Open (−π) → Closed (π)**
+
+Reversal is of the internal forward unfolding component, not of the underlying rotation or the direction of background time. A structure remains on its selected background branch. Internal spatial spreading and return must also be distinguished from the relative motion of its center; the center may move or remain stationary in a chosen frame.
+
+#### 3. Compton scale, recurrence, and charge direction (§4)
+
+For the electron example, the paper uses the Compton half-wavelength as its reference model radius r = h/(2mₑc), with open time tₒ = r/c = π/ωₒ, where ωₒ = mₑc²/ℏ in that example. The one-light-year thought experiment is a rescaling of the model path, visualizing outward unfolding, the closed transition, inward unfolding, and reclosure. Equal phase spans of π do not imply equal durations.
+
+The published paper formally connects the Schwarzschild clock-rate deficit to an effective closed-interval parameter:
+
+t꜀ = tₒ[1 − √(1 − 2Gmₑ/(rc²))] ≈ Gmₑ/c³ ≈ 2.26 × 10⁻⁶⁶ s (electron, weak-field approximation).
+
+This differs from the exploratory reduced-Compton-length estimate in the [early research note](research-notes/2026-11-05-temporal-phase-reversal-and-spherical-localization.md#10-connection-to-the-published-spherical-extension-2026-11-15). Use the published convention when discussing the paper. Within the model, mass is related to phase repetition rate, while the Compton radius decreases as mass increases. The paper then examines possible cumulative effects of closure on temporal unfolding and considers whether the directional configurations of Paper 7 remain through reclosure.
+
+#### 4. Verification scope
+
+The identities, geometric construction, and normalized relativistic mapping can be checked directly. The light–matter phase sequence is the current structural model. The closed-interval estimate is conditional on the stated reference radius and gravitational mapping, not a measured electron time. A dynamical law for localization, detection probabilities, and independent quantitative links to time dilation, gravity, and observed charge remain research questions. The spherical geometry is not itself a measured cosmological expansion law.
+
 
 ---
 
@@ -391,6 +417,7 @@ Agreement among different AI systems is not treated as proof. Disagreement is al
 5. *A Relative-Phase Unfolding Representation of General Relativity: The Schwarzschild Case* — Zenodo, 2026. DOI: `10.5281/zenodo.21903644`
 6. *Three-Phase Geometry and Phase Unfolding: Connections to Relativity and Quantum Mechanics* — Zenodo, 2026. DOI: `10.5281/zenodo.21962226`
 7. *Phase Directions after Unfolding and the Emergence of Discrete Charge Ratios* — Zenodo, 2026. DOI: `10.5281/zenodo.22127760`
+8. *Spherical Extension of Phase Unfolding: Geometric Structures of Spacetime, Light, and Matter* — Zenodo, 2026, version 1.0 (2026-11-15). Concept DOI: `10.5281/zenodo.24248600`; version DOI: `10.5281/zenodo.24248601`.
 
 For the development history connecting these records with repository structures, see `PROVENANCE.md`.
 

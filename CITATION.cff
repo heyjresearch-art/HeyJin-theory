@@ -66,3 +66,18 @@ references:
         given-names: "J. San"
     year: 2026
     doi: "10.5281/zenodo.21962226"
+  - type: article
+    title: "Phase Directions after Unfolding and the Emergence of Discrete Charge Ratios"
+    authors:
+      - family-names: "Park"
+        given-names: "J. San"
+    year: 2026
+    doi: "10.5281/zenodo.22127760"
+  - type: article
+    title: "Spherical Extension of Phase Unfolding: Geometric Structures of Spacetime, Light, and Matter"
+    authors:
+      - family-names: "Park"
+        given-names: "J. San"
+    year: 2026
+    doi: "10.5281/zenodo.24248600"
+    url: "https://doi.org/10.5281/zenodo.24248601"

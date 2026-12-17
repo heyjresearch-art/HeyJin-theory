@@ -4,6 +4,8 @@
 **Date:** 2026-11-05  
 **Status:** Working geometric and physical hypothesis. This note records an exploratory line of reasoning; it is not an experimentally established model of photons or particles.
 
+**Development update (2026-12-17):** The original exploratory note is retained below. See [§10](#10-connection-to-the-published-spherical-extension-2026-11-15) for the published paper's refined model and calculation convention.
+
 ## Central statement
 
 > **Time progresses in one direction, while the internal temporal-phase orientation of matter periodically reverses. The repeated reversals may allow the spatially unfolded structure of matter to remain within a bounded region, even though the complete time–phase path never moves backward in time.**
@@ -205,3 +207,32 @@ This note preserves the structural proposal and the provenance of its mathematic
 > **Light is a structure in which forward phase unfolding accumulates as spatial propagation, whereas matter is a structure in which phase advance and reversal recur, allowing spatial localization.**
 
 In this formulation, **reversal concerns the forward unfolding component, not the underlying phase rotation direction or the global direction of time**. The same chosen hyperbolic branch is retained, and a localized matter structure can still move as a whole. The physical localization mechanism remains a working interpretation of phase unfolding.
+
+## 10. Connection to the published spherical extension (2026-11-15)
+
+**Added 2026-12-17.** The subsequent paper is J. San Park, *Spherical Extension of Phase Unfolding: Geometric Structures of Spacetime, Light, and Matter*, version 1.0, published 2026-11-15 ([version DOI](https://doi.org/10.5281/zenodo.24248601); [concept DOI](https://doi.org/10.5281/zenodo.24248600)).
+
+The paper connects the initial question of localization to the spherical extension of the circle–hyperbola geometry:
+
+**Continuous background unfolding → shared spatial phase structure of light and matter → different temporal continuation → recurrent closure of matter**
+
+The open phase intervals of matter alternate in internal unfolding direction: **Open (π) → Closed (π) → Open (−π) → Closed (π)**. As clarified in §9, the reversal is of internal forward unfolding, not the global time direction or the underlying rotation. Center motion and internal spatial spreading and return are distinct.
+
+### From the exploratory numerical estimate to the published convention
+
+Section 7 used the reduced Compton length ℏ/(mₑc), while assigning an open time tₒ = π/ωₒ. The published paper (§4.1) instead uses the Compton half-wavelength as the reference radius:
+
+r = h/(2mₑc) = πℏ/(mₑc), and tₒ = r/c = π/ωₒ, with ωₒ = mₑc²/ℏ.
+
+Formally connecting the weak-field Schwarzschild clock-rate deficit at that radius to an effective closed-interval parameter gives:
+
+```text
+t꜀ = tₒ[1 − √(1 − 2Gmₑ/(rc²))]
+   ≈ tₒ Gmₑ/(rc²)
+   = Gmₑ/c³
+   ≈ 2.26 × 10⁻⁶⁶ s
+```
+
+The factor of π between the earlier estimate (7.09 × 10⁻⁶⁶ s) and the published estimate arises from the change of reference radius; the open duration remains π/ωₒ. Neither estimate measures an electron's actual closed interval. In the published model the estimate depends on mass; it does not establish a universal species-independent t꜀.
+
+The earlier calculation and its open questions are intentionally preserved. For the current published model, use the half-wavelength convention and the version DOI above.
