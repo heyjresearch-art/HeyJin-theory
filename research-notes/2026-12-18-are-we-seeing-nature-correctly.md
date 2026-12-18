@@ -1,7 +1,7 @@
 # Are We Seeing Nature Correctly? — From Light Propagation to Matter Reclosure
 
 **Source:** J. San Park (qtioner), [우리는 자연을 제대로 보고 있을까?](https://velog.io/@qtioner/series/우리는-자연을-제대로-보고-있을까), Velog, 2026-12-17–18.  
-**Status:** five published articles as of 2026-12-18. English research synthesis, not a verbatim translation or a new paper.  
+**Status:** six published articles as of 2026-12-18. English research synthesis, not a verbatim translation or a new paper.  
 **Primary research:** [Spherical Extension of Phase Unfolding: Geometric Structures of Spacetime, Light, and Matter](https://doi.org/10.5281/zenodo.24248601) (2026-11-15, v1.0).  
 **Development history:** [Temporal Phase Reversal and the Localized Structure of Matter](2026-11-05-temporal-phase-reversal-and-spherical-localization.md).
 
@@ -67,11 +67,25 @@ Matter is represented by alternating open and closed intervals:
 
 The background continues unfolding outward. It is the structure's internal phase path that closes, not background time. Internal spatial spreading and return are distinguished from motion of the structure's center. The connection to the directional charge-ratio study is a research question, not part of the direct derivation in this series.
 
-## Next research question
+### 6. Does matter also spread like light?
 
-The published spherical-extension paper already provides a reference Compton half-wavelength h/(2mc) and a microscopic open-interval example tₒ = π/ωₒ, with ωₒ = mc²/ℏ for the reference at rest. The subsequent inquiry can examine two connected issues: what light-like spatial unfolding means for massive matter during a short open phase interval, and whether a recurrent closed interval changes the portion of phase progression that appears as observable time. The model's effective closed interval is not an independently measured duration. Its mapping to measured clock rates, and in particular its dependence on relative motion or gravitation, is a quantitative question.
+[물질도 빛처럼 퍼질까?](https://velog.io/@qtioner/우리는-자연을-제대로-보고-있을까-물질도-빛처럼-퍼질까)
 
-The next Velog installment is not included among the published articles in this record.
+A microscope thought experiment asks what would become visible if a very short interval of the matter phase path could be examined in isolation. In the proposed model, massive matter undergoes light-like spherical spreading in its open phase interval; what distinguishes it from light is its recurrent return and reclosure, not the absence of a wave structure. The thought experiment is conceptual, not a performed measurement.
+
+Use standard matter-wave relations E = hf = ℏω, and E₀ = mc², to define the rest Compton frequency f꜀ = mc²/h. The electron reference values are f꜀ ≈ 1.24 × 10²⁰ Hz, T꜀ = 1/f꜀ ≈ 8.1 × 10⁻²¹ s, and T꜀/2 ≈ 4.0 × 10⁻²¹ s. The corresponding Compton half-wavelength is h/(2mc) ≈ 1.21 × 10⁻¹² m. Paper 8 uses this half-period and half-wavelength as reference scales for the open interval, not measured electron dimensions or a measured reclosure period.
+
+For the model, an open phase interval and a closed phase interval each span π in magnitude. Their durations need not be equal. Let tₒ be the open interval and t꜀ the closed interval in a common model progression parameter. Phase evolution continues in both; only the open interval contributes to the model's outward manifestation of time. The fraction is
+
+F = tₒ/(tₒ + t꜀).
+
+With positive t꜀, F is less than one; at fixed t꜀ the fraction decreases when tₒ decreases. Background progression itself does not stop during closure.
+
+The established relativistic clock-rate relation for inertial relative motion is dτ/dt = √(1 − v²/c²). With the phase convention kx − ωt, the phase accumulated along a free massive particle's classical trajectory is Δθ = −(mc²/ℏ)Δτ. These relations motivate the model's inquiry into how phase evolution and the observable accumulation of time may be connected.
+
+**Next verification:** derive a mapping between the model's F and independently measured clock-rate ratios, including the reference clock's own recurrent structure, rather than identifying F directly with dτ/dt. Establish how relative motion and gravitation change the model intervals, and whether the proposed short open interval predicts independently testable matter-wave behavior.
+
+**Sources:** [OpenStax: De Broglie's Matter Waves](https://openstax.org/books/university-physics-volume-3/pages/6-5-de-broglies-matter-waves); [NIST physical constants](https://physics.nist.gov/cuu/Constants/); [Paper 8](https://doi.org/10.5281/zenodo.24248601).
 
 ## Reading guidance
 
