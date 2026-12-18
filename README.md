@@ -183,13 +183,13 @@ Re-expresses the same hyperbola `(tan θ, sec θ)` as a continuous polar path `R
 
 ## Public Research Discussion — Are We Seeing Nature Correctly? (Velog)
 
-[우리는 자연을 제대로 보고 있을까?](https://velog.io/@qtioner/series/우리는-자연을-제대로-보고-있을까) is a public inquiry series by qtioner (J. San Park). The first seven articles (2026-12-17–18) revisit ordinary spherical light propagation, construct spheres from hyperbolic and wave geometries, separate a fixed emission origin from changing wavefront radius, compare continuous light unfolding with recurrent matter reclosure, examine the Compton-scale open interval of matter and the possible relation between reclosure and time dilation, and investigate how finite temporal resolution could produce a spatial density from successive spherical configurations. The series extends the discussion of Paper 8 rather than replacing the published paper.
+[우리는 자연을 제대로 보고 있을까?](https://velog.io/@qtioner/series/우리는-자연을-제대로-보고-있을까) is a public inquiry series by qtioner (J. San Park). The first eight articles (2026-12-17–18) revisit ordinary spherical light propagation, construct spheres from hyperbolic and wave geometries, separate a fixed emission origin from changing wavefront radius, compare continuous light unfolding with recurrent matter reclosure, examine the Compton-scale open interval of matter and the possible relation between reclosure and time dilation, investigate how finite temporal resolution could produce a spatial density from successive spherical configurations, and consider reference-independent unfolding through the inexhaustible-spring metaphor and the distinction between phase θ and relative phase Δθ. The series extends the discussion of Paper 8 rather than replacing the published paper.
 
 [Read the English research synthesis, original article links, and development path](research-notes/2026-12-18-are-we-seeing-nature-correctly.md).
 
-Latest article: [⑦ 확률은 물질이 존재하는 방식일까?](https://velog.io/@qtioner/우리는-자연을-제대로-보고-있을까-확률은-물질이-존재하는-방식일까) — compares the Compton period with a microscopy time scale and derives a conditional spherical density, ρ(r) = 1/(4πRr²), for constant-speed isotropic unfolding with uniform time sampling. Its correspondence to quantum probability remains a research question.
+Latest article: [⑧ 마르지 않는 샘물, 모든 곳이 중심이 될 수 있을까?](https://velog.io/@qtioner/우리는-자연을-제대로-보고-있을까-마르지-않는-샘물-모든-곳이-중심이-될-수-있을까) — explores how changing the reference origin can preserve relative relations in the hyperbolic and wave representations. The two remain current structural candidates to evaluate before introducing new ones.
 
-**Spherical light propagation → Circle–hyperbola geometry → Phase difference → Wave/background comparison → Direction selection and matter reclosure → Short open intervals and observable time → Finite temporal resolution and spatial density**
+**Spherical light propagation → Circle–hyperbola geometry → Phase difference → Wave/background comparison → Direction selection and matter reclosure → Short open intervals and observable time → Finite temporal resolution and spatial density → Reference independence of unfolding**
 
 ---
 
