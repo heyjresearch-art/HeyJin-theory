@@ -1,7 +1,7 @@
-# Are We Seeing Nature Correctly? — From Light Propagation to Matter Reclosure
+# Are We Seeing Nature Correctly? — From Light Propagation to Matter Reclosure and Spatial Density
 
 **Source:** J. San Park (qtioner), [우리는 자연을 제대로 보고 있을까?](https://velog.io/@qtioner/series/우리는-자연을-제대로-보고-있을까), Velog, 2026-12-17–18.  
-**Status:** six published articles as of 2026-12-18. English research synthesis, not a verbatim translation or a new paper.  
+**Status:** seven published articles as of 2026-12-18. English research synthesis, not a verbatim translation or a new paper.  
 **Primary research:** [Spherical Extension of Phase Unfolding: Geometric Structures of Spacetime, Light, and Matter](https://doi.org/10.5281/zenodo.24248601) (2026-11-15, v1.0).  
 **Development history:** [Temporal Phase Reversal and the Localized Structure of Matter](2026-11-05-temporal-phase-reversal-and-spherical-localization.md).
 
@@ -9,7 +9,7 @@
 
 The series starts from an observable phenomenon that is often taken for granted: light from an ideal isotropic point source spreads on spherical wavefronts, unlike a finite set of separated projectiles. Rather than starting with an assumed material carrier or treating the observed radius as a displacement of the emission center, the articles investigate the relation between temporal progression, spatial representation, and the phase structure.
 
-**Spherical light propagation → circle–hyperbola geometry → phase difference → wave/background comparison → direction selection and matter reclosure**
+**Spherical light propagation → circle–hyperbola geometry → phase difference → wave/background comparison → direction selection and matter reclosure → short open intervals and observable time → finite temporal resolution and spatial density**
 
 The sequence preserves how the question developed. Established wave and relativistic equations serve as reference relations; the proposed structural interpretation remains open to independent evaluation.
 
@@ -87,12 +87,42 @@ The established relativistic clock-rate relation for inertial relative motion is
 
 **Sources:** [OpenStax: De Broglie's Matter Waves](https://openstax.org/books/university-physics-volume-3/pages/6-5-de-broglies-matter-waves); [NIST physical constants](https://physics.nist.gov/cuu/Constants/); [Paper 8](https://doi.org/10.5281/zenodo.24248601).
 
+### 7. Is probability a way matter exists?
+
+[확률은 물질이 존재하는 방식일까?](https://velog.io/@qtioner/우리는-자연을-제대로-보고-있을까-확률은-물질이-존재하는-방식일까)
+
+The sixth article's microscope thought experiment is extended from a single open phase interval to the effect of finite temporal resolution. The question is what a detector records when the proposed internal spherical evolution cannot be resolved: separate instantaneous configurations, or a spatial distribution accumulated over an observation interval?
+
+The electron rest Compton period T꜀ = h/(mc²) is about 8.09 × 10⁻²¹ s. The article compares this reference scale with the 625 × 10⁻¹⁸ s attosecond electron microscopy time scale reported in 2024. Their ratio is approximately 77,000. This is a comparison of time scales, not experimental observation of that many electron reclosure cycles or evidence that the microscope can resolve the proposed internal structure.
+
+The proposed internal phase path is illustrated schematically as an ∞-shaped one-directional path. Its spherical extension gives successive expanding and contracting surfaces, each corresponding to a particular time in the model. When the time evolution cannot be separately resolved, the sequence motivates a time-accumulated spatial density.
+
+![FIG. 5 — Phase path, successive spherical surfaces, and time-accumulated spatial density](https://velog.velcdn.com/images/qtioner/post/9d9cd480-5abc-4416-9026-90e508ff888b/image.png)
+
+*FIG. 5 — Conceptual illustration from the public article; not experimental imagery.*
+
+**Conditional radial-density calculation.** For an ideal isotropic open interval of duration T꜀/2, take r(t) = ct with 0 < r < R, where R = cT꜀/2 = h/(2mc) ≈ 1.21 × 10⁻¹² m for the electron. With uniform sampling in time and equal weight in all directions, the radial probability element is dP = dr/R. Since dV = 4πr²dr, the normalized volume density in this idealized model is
+
+ρ(r) = 1/(4πRr²),       0 < r < R.
+
+Thus P(r ≤ R/2) = 1/2, whereas the corresponding volume fraction is (1/2)³ = 1/8. The apparent central divergence is integrable in the volume measure but requires physical treatment. This is a time-weighted geometric distribution under stated assumptions; R is a model reference scale, not a measured electron radius.
+
+**Comparison with established wave mathematics.** Away from the origin, an ordinary spherically symmetric scalar wave satisfying the wave equation at speed c admits
+
+ψ(r,t) = [F(r − ct) + G(r + ct)]/r.
+
+The outward and inward terms show that spherical expansion and contraction already have mathematical representations. The common 1/r amplitude factor leads to a 1/r² geometric factor in squared amplitude, but the functions F and G also contribute and may interfere. The resemblance to ρ = |ψ|² in quantum mechanics motivates comparison; it does not derive the Born rule, massive-electron dynamics, or recurring reclosure. The repetition is a proposed physical pattern to be tested in observations, not a consequence of the existence of these two mathematical solutions.
+
+**Development decision:** retain the distinction between a detector's finite-time accumulation of spatial occupancy and coherent addition of wave amplitudes. The next questions are how the proposed recurrence and phase interference determine the measurement response, how to treat the center, and whether the resulting distribution can reproduce or distinguish itself from actual quantum probabilities. Preserve the geometric calculation as a conditional result rather than an empirical confirmation.
+
+**Sources:** [Paper 8](https://doi.org/10.5281/zenodo.24248601); [Attosecond Electron Microscopy and Diffraction, Science Advances (2024)](https://doi.org/10.1126/sciadv.adp5805); [Spherical Waves — University of Texas](https://farside.ph.utexas.edu/teaching/315/Waves/node55.html).
+
 ## Reading guidance
 
 - **Established:** circle–hyperbola identities, phase relations of ideal waves, and the special-relativistic interval.
-- **Geometric correspondence:** construction of Euclidean circles/spheres from curve points and the radius comparisons under the stated assumptions.
+- **Geometric correspondence:** construction of Euclidean circles/spheres from curve points, the radius comparisons, and the conditional normalized radial density under the stated assumptions.
 - **Structural interpretation:** light as continuous open unfolding with a fixed emission origin, matter as repeated open–closed phase evolution, and selection of an internal phase direction.
-- **Open verification:** a physical law for reclosure and localization; independent predictions for clock-rate changes; the relation of the geometry to measured cosmological expansion; and the physical mapping to charge.
+- **Open verification:** a physical law for reclosure and localization; independent predictions for clock-rate changes; the relation of the geometry to measured cosmological expansion; the physical mapping to charge; and the relation between time-accumulated density, phase interference, and quantum measurement.
 
 The progression of questions is part of the research record. Do not replace it with an assertion that the proposed interpretation has already been experimentally verified.
 
