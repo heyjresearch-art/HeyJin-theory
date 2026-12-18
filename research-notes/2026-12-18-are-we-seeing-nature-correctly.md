@@ -1,7 +1,7 @@
-# Are We Seeing Nature Correctly? — From Light Propagation to Matter Reclosure and Spatial Density
+# Are We Seeing Nature Correctly? — Light, Matter, Spatial Density, and Reference Independence
 
 **Source:** J. San Park (qtioner), [우리는 자연을 제대로 보고 있을까?](https://velog.io/@qtioner/series/우리는-자연을-제대로-보고-있을까), Velog, 2026-12-17–18.  
-**Status:** seven published articles as of 2026-12-18. English research synthesis, not a verbatim translation or a new paper.  
+**Status:** eight published articles as of 2026-12-18. English research synthesis, not a verbatim translation or a new paper.  
 **Primary research:** [Spherical Extension of Phase Unfolding: Geometric Structures of Spacetime, Light, and Matter](https://doi.org/10.5281/zenodo.24248601) (2026-11-15, v1.0).  
 **Development history:** [Temporal Phase Reversal and the Localized Structure of Matter](2026-11-05-temporal-phase-reversal-and-spherical-localization.md).
 
@@ -9,7 +9,7 @@
 
 The series starts from an observable phenomenon that is often taken for granted: light from an ideal isotropic point source spreads on spherical wavefronts, unlike a finite set of separated projectiles. Rather than starting with an assumed material carrier or treating the observed radius as a displacement of the emission center, the articles investigate the relation between temporal progression, spatial representation, and the phase structure.
 
-**Spherical light propagation → circle–hyperbola geometry → phase difference → wave/background comparison → direction selection and matter reclosure → short open intervals and observable time → finite temporal resolution and spatial density**
+**Spherical light propagation → circle–hyperbola geometry → phase difference → wave/background comparison → direction selection and matter reclosure → short open intervals and observable time → finite temporal resolution and spatial density → reference independence of unfolding**
 
 The sequence preserves how the question developed. Established wave and relativistic equations serve as reference relations; the proposed structural interpretation remains open to independent evaluation.
 
@@ -117,11 +117,32 @@ The outward and inward terms show that spherical expansion and contraction alrea
 
 **Sources:** [Paper 8](https://doi.org/10.5281/zenodo.24248601); [Attosecond Electron Microscopy and Diffraction, Science Advances (2024)](https://doi.org/10.1126/sciadv.adp5805); [Spherical Waves — University of Texas](https://farside.ph.utexas.edu/teaching/315/Waves/node55.html).
 
+### 8. An inexhaustible spring — can every location be a center?
+
+[마르지 않는 샘물, 모든 곳이 중심이 될 수 있을까?](https://velog.io/@qtioner/우리는-자연을-제대로-보고-있을까-마르지-않는-샘물-모든-곳이-중심이-될-수-있을까)
+
+The article revisits the metaphor of the inexhaustible spring: a normal spring has a specified source, whereas in the proposed background geometry the same relative unfolding construction can be made with different reference origins. Pascal's image of an infinite sphere with a center everywhere and no circumference, and Nicholas of Cusa's earlier reflection on the lack of a fixed cosmic center, provide historical parallels rather than evidence for Phase Unfolding Theory. The inquiry starts from an equilateral triangle: any vertex can be chosen as the reference without changing the distance relations to the other vertices. For an ideal Euclidean spatial slice, the set of points at distance R from a selected location is a sphere, and translating the reference translates that sphere without changing its geometry.
+
+**Phase coordinate versus relative phase.** A change of reference is not a change of the underlying phase structure. If a phase coordinate θ is assigned, a reference θ₀ gives Δθ = θ − θ₀. Reference freedom does not establish the nonexistence of an underlying absolute phase, nor by itself demonstrate that one is physically observable. The research question concerns relative relations rather than a privileged global origin.
+
+**Two structural candidates.** The public article examines the hyperbolic representation of background spacetime and the wave representation of light and matter. Both allow relative descriptions under appropriate transformations:
+
+- In normalized hyperbolic geometry, Lorentz boosts preserve t² − s². On a reference branch, t = cosh φ and s = sinh φ. The relative rapidity is φ_B − φ_A. The associated circular phase mapping is sin θ_rel = tanh(φ_B − φ_A); it is not generally the simple subtraction of circular angles obtained separately through a nonlinear map.
+- For the ideal plane-wave phase convention, Δθₚ = kΔx − ωΔt. Changing the reference event subtracts a constant from the phase without changing the difference between events. A fixed-origin spherical wave is a distinct configuration: changing its coordinate origin does not move its physical emission center.
+
+The common feature investigated is the preservation of relational structure when the reference is changed, not the claim that all curves, fields, or physical configurations are homogeneous.
+
+**Comparison with cosmology.** In a homogeneous, isotropic cosmological model, the Hubble relation v = H(t)d describes relative recession on spatial slices without selecting one particular comoving location as the expansion center. This is compatible with the reference-independence question but is not a derivation of H(t), an accelerating expansion law, or physical spherical generation from the proposed phase geometry.
+
+**Research direction chosen:** retain the hyperbolic background and wave-based structure as the two current candidates. Other structures are possible in principle. First test how far the existing candidates account for observations; investigate an additional structural candidate when a reproducible observation, mathematical inconsistency, or unresolved relation shows the current candidates are insufficient. Do not treat the choice as a proof that these are the only possible forms. The next question concerns whether and how matter changes the surrounding spacetime relation, including gravitational clock-rate differences.
+
+**Sources:** [Paper 8](https://doi.org/10.5281/zenodo.24248601); [Stanford Encyclopedia of Philosophy — Nicholas of Cusa](https://plato.stanford.edu/entries/cusanus/); [NASA — Webb Telescope & The Big Bang](https://science.nasa.gov/mission/webb/big-bang-q-and-a/); [Historical discussion of Pascal's sphere, Cambridge University Press](https://www.cambridge.org/core/books/abs/more-heat-than-light/fearful-spheres-of-pascal-and-parmenides/3A285E1013A3294A3B1AD518359E4FB2).
+
 ## Reading guidance
 
 - **Established:** circle–hyperbola identities, phase relations of ideal waves, and the special-relativistic interval.
 - **Geometric correspondence:** construction of Euclidean circles/spheres from curve points, the radius comparisons, and the conditional normalized radial density under the stated assumptions.
-- **Structural interpretation:** light as continuous open unfolding with a fixed emission origin, matter as repeated open–closed phase evolution, and selection of an internal phase direction.
+- **Structural interpretation:** light as continuous open unfolding with a fixed emission origin, matter as repeated open–closed phase evolution, selection of an internal phase direction, and the hypothesis of reference-independent background unfolding.
 - **Open verification:** a physical law for reclosure and localization; independent predictions for clock-rate changes; the relation of the geometry to measured cosmological expansion; the physical mapping to charge; and the relation between time-accumulated density, phase interference, and quantum measurement.
 
 The progression of questions is part of the research record. Do not replace it with an assertion that the proposed interpretation has already been experimentally verified.
