@@ -55,7 +55,7 @@ The identities, geometric construction, and normalized relativistic mapping can 
 
 ## Public Inquiry Series: Are We Seeing Nature Correctly?
 
-[Series research synthesis and original Velog articles](research-notes/2026-12-18-are-we-seeing-nature-correctly.md) — first eight published installments, 2026-12-18. This is a source-linked explanation of the development path, supplementing Paper 8.
+[Series research synthesis and original Velog articles](research-notes/2026-12-18-are-we-seeing-nature-correctly.md) — twelve published installments, updated 2026-12-19. This is a source-linked explanation of the development path, supplementing Paper 8.
 
 The key distinctions introduced in the series are:
 
@@ -74,6 +74,30 @@ The key distinctions introduced in the series are:
 - The eighth article extends the inexhaustible-spring metaphor: any reference origin may be selected for the proposed homogeneous unfolding relation. Distinguish the underlying phase coordinate θ from a reference-relative difference Δθ = θ − θ₀. Freedom to choose the reference does not prove or disprove the physical existence or observability of an absolute phase.
 - Compare Lorentz invariance and relative rapidity φ_B − φ_A with the phase difference Δθₚ = kΔx − ωΔt of an ideal plane wave. When relating rapidity to circular phase, use sin θ_rel = tanh(φ_B − φ_A); do not equate the nonlinear relative-phase mapping with arbitrary subtraction of individual circular angles. Changing a reference does not change the physical emission event of an existing spherical wave.
 - Retain hyperbolic background geometry and wave-based light/matter structure as current candidate representations. Their shared reference-independence motivates comparison with homogeneous and isotropic cosmology; it does not establish a physical expansion law. Test the existing candidates first and consider additional structures when an observation or mathematical inconsistency reveals a limitation; do not assume these two exhaust possible forms. See [published article 8](https://velog.io/@qtioner/우리는-자연을-제대로-보고-있을까-마르지-않는-샘물-모든-곳이-중심이-될-수-있을까).
+
+### Integrated understanding after installments 9–12 (2026-12-19)
+
+The series clarifies two distinct relationships: **temporal unfolding about a specified center** and **relative displacement of a persistent material center**. These should be retained as an explicit conceptual distinction, not collapsed into a single label for motion.
+
+| Concept | Research interpretation and comparison |
+|---|---|
+| Phase coordinate θ and phase difference Δθ | Identify phase state and compare reference-relative changes; distinguish wave phase from normalized relativistic phase mappings. |
+| Background spacetime | Open hyperbolic unfolding and its spherical geometric representation; no privileged spatial origin is required by the construction. |
+| Light | Continuous open phase evolution, with outward propagation of the wavefront about a specified emission event; r = cΔT for an ideal vacuum wavefront. |
+| Matter | Candidate repeated open–closed internal evolution maintains a center; coordinate velocity of that center is v = dC/dT, relative to a chosen frame. |
+| Gravity | Candidate modification of the surrounding unfolding relation by the recurrence of closed intervals; compare the clock-rate and gradient laws independently. |
+| Charge and composite structure | Candidate direction selection, normalized ratios, and shared central closure with directional asymmetry remaining outside the center. |
+| Electromagnetic field | Candidate influence of retained directional phase relations on the background; distinguish internal composite binding from ordinary electromagnetic interaction. |
+
+For the standard wave-phase convention, Δθₚ = k·Δx − ωΔT. If x denotes a specified material center, k·ΔC describes the displacement contribution; for spherical light, Δr is the changing wavefront radius relative to the emission event. The two are not interchangeable. Temporal phase evolution at a fixed position does not negate light's spatial propagation. The phase velocity of a wave and the velocity of a material center must remain conceptually distinct.
+
+The working closure comparison holds t꜀ fixed while changing tₒ, so F = tₒ/(tₒ + t꜀) and the closure frequency 1/(tₒ + t꜀) change. This is a modeling comparison, not yet a mass law; reconcile it with the prior conditional electron-scale estimate. A conserved amount distributed over a sphere gives a 1/r² surface density. This motivates a comparison of gravitational and electromagnetic field falloff without equating the two interactions or deriving either source law.
+
+The charge-ratio geometry and shared closure in Paper 7 (see §6A here) motivate the question of how fractional directional configurations could form a common center. The residual internal directions can remain even when their normalized sum is zero. The relation to composite binding and external electromagnetic fields is a research candidate, not a confirmed force law.
+
+**Development path:** phase coordinate → circle/hyperbola → background unfolding → light or recurrent matter → center relations and time manifestation → gravitational relation; phase direction → discrete ratios → shared closure → remaining direction → candidate electromagnetic relation.
+
+[Read the integrated concept map, article-by-article discussion, and open verification questions](research-notes/2026-12-18-are-we-seeing-nature-correctly.md#integrated-concept-map-2026-12-19).
 
 ---
 
