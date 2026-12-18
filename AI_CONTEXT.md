@@ -55,7 +55,7 @@ The identities, geometric construction, and normalized relativistic mapping can 
 
 ## Public Inquiry Series: Are We Seeing Nature Correctly?
 
-[Series research synthesis and original Velog articles](research-notes/2026-12-18-are-we-seeing-nature-correctly.md) — first seven published installments, 2026-12-18. This is a source-linked explanation of the development path, supplementing Paper 8.
+[Series research synthesis and original Velog articles](research-notes/2026-12-18-are-we-seeing-nature-correctly.md) — first eight published installments, 2026-12-18. This is a source-linked explanation of the development path, supplementing Paper 8.
 
 The key distinctions introduced in the series are:
 
@@ -70,6 +70,10 @@ The key distinctions introduced in the series are:
 - The seventh article extends the microscope thought experiment from instantaneous spherical configurations to finite-time spatial accumulation. The 625 as attomicroscopy reference time scale is roughly 77,000 electron Compton periods (~8.09 × 10⁻²¹ s); this does not establish a measured internal recurrence.
 - Under ideal isotropic, constant-speed radial unfolding in an open Compton half-period and uniform time sampling, R = h/(2mc), dP = dr/R, and the normalized volume density is ρ(r) = 1/(4πRr²) for 0 < r < R. For r ≤ R/2, the model assigns 50% probability to 12.5% of the volume.
 - Compare the established spherical scalar-wave solution ψ(r,t) = [F(r − ct) + G(r + ct)]/r and the quantum probability expression ρ = |ψ|². The shared radial factor is a geometric correspondence. Distinguish time averaging from coherent amplitude superposition; the actual detector response, center singularity, reclosure dynamics, and mapping to quantum probabilities remain open. See [published article 7](https://velog.io/@qtioner/우리는-자연을-제대로-보고-있을까-확률은-물질이-존재하는-방식일까).
+
+- The eighth article extends the inexhaustible-spring metaphor: any reference origin may be selected for the proposed homogeneous unfolding relation. Distinguish the underlying phase coordinate θ from a reference-relative difference Δθ = θ − θ₀. Freedom to choose the reference does not prove or disprove the physical existence or observability of an absolute phase.
+- Compare Lorentz invariance and relative rapidity φ_B − φ_A with the phase difference Δθₚ = kΔx − ωΔt of an ideal plane wave. When relating rapidity to circular phase, use sin θ_rel = tanh(φ_B − φ_A); do not equate the nonlinear relative-phase mapping with arbitrary subtraction of individual circular angles. Changing a reference does not change the physical emission event of an existing spherical wave.
+- Retain hyperbolic background geometry and wave-based light/matter structure as current candidate representations. Their shared reference-independence motivates comparison with homogeneous and isotropic cosmology; it does not establish a physical expansion law. Test the existing candidates first and consider additional structures when an observation or mathematical inconsistency reveals a limitation; do not assume these two exhaust possible forms. See [published article 8](https://velog.io/@qtioner/우리는-자연을-제대로-보고-있을까-마르지-않는-샘물-모든-곳이-중심이-될-수-있을까).
 
 ---
 
