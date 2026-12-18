@@ -1,7 +1,7 @@
-# Are We Seeing Nature Correctly? — Light, Matter, Spatial Density, and Reference Independence
+# Are We Seeing Nature Correctly? — Phase, Spacetime, Light, Matter, Gravity, and Charge
 
-**Source:** J. San Park (qtioner), [우리는 자연을 제대로 보고 있을까?](https://velog.io/@qtioner/series/우리는-자연을-제대로-보고-있을까), Velog, 2026-12-17–18.  
-**Status:** eight published articles as of 2026-12-18. English research synthesis, not a verbatim translation or a new paper.  
+**Source:** J. San Park (qtioner), [우리는 자연을 제대로 보고 있을까?](https://velog.io/@qtioner/series/우리는-자연을-제대로-보고-있을까), Velog, 2026-12-17–19.  
+**Status:** twelve published articles as of 2026-12-19 (original synthesis created 2026-12-18 and extended 2026-12-19). English research synthesis, not a verbatim translation or a new paper.  
 **Primary research:** [Spherical Extension of Phase Unfolding: Geometric Structures of Spacetime, Light, and Matter](https://doi.org/10.5281/zenodo.24248601) (2026-11-15, v1.0).  
 **Development history:** [Temporal Phase Reversal and the Localized Structure of Matter](2026-11-05-temporal-phase-reversal-and-spherical-localization.md).
 
@@ -9,7 +9,7 @@
 
 The series starts from an observable phenomenon that is often taken for granted: light from an ideal isotropic point source spreads on spherical wavefronts, unlike a finite set of separated projectiles. Rather than starting with an assumed material carrier or treating the observed radius as a displacement of the emission center, the articles investigate the relation between temporal progression, spatial representation, and the phase structure.
 
-**Spherical light propagation → circle–hyperbola geometry → phase difference → wave/background comparison → direction selection and matter reclosure → short open intervals and observable time → finite temporal resolution and spatial density → reference independence of unfolding**
+**Spherical light propagation → circle–hyperbola geometry → phase difference → wave/background comparison → direction selection and matter reclosure → short open intervals and observable time → finite temporal resolution and spatial density → reference independence of unfolding → gravitational modification → center motion versus temporal unfolding → direction selection → shared closure and remaining direction**
 
 The sequence preserves how the question developed. Established wave and relativistic equations serve as reference relations; the proposed structural interpretation remains open to independent evaluation.
 
@@ -138,11 +138,87 @@ The common feature investigated is the preservation of relational structure when
 
 **Sources:** [Paper 8](https://doi.org/10.5281/zenodo.24248601); [Stanford Encyclopedia of Philosophy — Nicholas of Cusa](https://plato.stanford.edu/entries/cusanus/); [NASA — Webb Telescope & The Big Bang](https://science.nasa.gov/mission/webb/big-bang-q-and-a/); [Historical discussion of Pascal's sphere, Cambridge University Press](https://www.cambridge.org/core/books/abs/more-heat-than-light/fearful-spheres-of-pascal-and-parmenides/3A285E1013A3294A3B1AD518359E4FB2).
 
+### 9. How does gravity affect the unfolding of time?
+
+중력은 어떻게 시간의 전개에 영향을 주는가? — [article series, installment 9](https://velog.io/@qtioner/series/우리는-자연을-제대로-보고-있을까).
+
+The inexhaustible-spring analogy changes the question from "what fills space?" to "how does the presence of matter modify the surrounding unfolding relation?" A material center repeatedly experiences open and closed phase intervals, whereas the background is continuously open in the model.
+
+The discussion returns to the prior Compton half-period and separates closure duration from closure frequency. As a working comparison, hold the closed duration t꜀ fixed and change the open duration tₒ = π/ωₒ. The open fraction F = tₒ/(tₒ + t꜀) decreases as tₒ decreases; the rate of closed intervals is 1/(tₒ + t꜀) when one closure follows each open interval. Thus increased recurrence, rather than a longer individual closure, is the proposed source of cumulative change. The fixed-duration comparison is a later modeling choice, not proof of a universal mass-independent t꜀, and must be reconciled with the conditional electron estimate in Paper 8 before generalizing it.
+
+If an amount Q per event is conserved and distributed isotropically over a spherical surface, its surface density is Q/(4πr²). This gives a geometric distance dependence, not by itself a gravitational field law. Multiple material centers and their contributions, the relation between a local closure fraction and surrounding geometry, and the distinction between a field gradient and gravitational clock rate remain to be established.
+
+The rubber-sheet analogy is revisited as a representation of a changed background geometry: light follows the geometry rather than requiring a distinct mechanical deflecting medium. The analogy is not a derivation of spacetime curvature or light bending. Compare the established Schwarzschild clock-rate relation for static observers and its weak-field limit; the model must reproduce both clock-rate and trajectory observations without arbitrary adjustment.
+
+### 10. What does it mean to be stationary?
+
+[멈춰 있다는 것은 무엇일까?](https://velog.io/@qtioner/우리는-자연을-제대로-보고-있을까-멈춰-있다는-것은-무엇일까)
+
+The conceptual turning point is the explicit distinction between the **position of a center** and **unfolding relative to that center**.
+
+- For one light emission event at position Cₑ and time Tₑ, an ideal spherical vacuum wavefront has radius r = c(T − Tₑ) about Cₑ in the chosen inertial frame. The source may subsequently move, but the already specified emission event is not moved by that motion.
+- Matter can retain a center through its proposed open–closed phase cycle. Its center C(T) may remain at a fixed coordinate or move relative to another center in a selected frame. For a material center, its coordinate velocity is dC/dT; resting and uniform-motion descriptions depend on the reference frame.
+- For the usual plane-wave convention, Δθₚ = k·Δx − ωΔT. Both terms contribute to phase differences. In the research interpretation, when comparing specified material-center positions, k·ΔC is the spatial contribution associated with their displacement. For a spherical wave, use radial displacement Δr relative to an emission event instead; a moving wavefront is not a moving emission center.
+
+The distinction is not a claim that light has no spatial propagation or that an ordinary spatial wave-phase term vanishes. Light has an outward-propagating wavefront at c; the new question is how that propagation is represented by temporal unfolding rather than a displacement of its emission center. Do not conflate light's wavefront speed, phase velocity, the observer's coordinate time, or the motion of a material center with each other.
+
+### 11. How does matter choose a phase direction?
+
+[물질은 어떻게 위상의 방향을 선택하는가?](https://velog.io/@qtioner/우리는-자연을-제대로-보고-있을까-물질은-어떻게-위상의-방향을-선택하는가)
+
+Separate two directional choices: the background hyperbolic branch, and the internal rotational direction of the open/closed structure. An internal direction reversal is not backward progression along the selected background-time branch.
+
+The model takes a selected background direction as a unit reference, two phase components with remaining relative directional freedoms 1/2 and 1/2, and one orthogonal component with freedom 1. These are directional weights, not energies or independently measured physical charges. Allowing both signs yields sixteen configurations; normalizing the signed sum by its maximum magnitude 3 gives −1, −2/3, −1/3, 0, +1/3, +2/3, +1. The numerical correspondence with observed charge ratios motivates the hypothesis that direction selection is required for reclosure; the physical dynamics and the sufficiency of this condition are not established.
+
+### 12. How do several phases become one material structure?
+
+[여러 위상은 어떻게 하나의 물질이 될까?](https://velog.io/@qtioner/우리는-자연을-제대로-보고-있을까-여러-위상은-어떻게-하나의-물질이-될까)
+
+The original Figures 5 and 6 in *Phase Directions after Unfolding and the Emergence of Discrete Charge Ratios* are reproduced in the article. Figure 5 illustrates two closed regions joined through open intervals. Figure 6 illustrates three fractional configurations sharing a central closed region while their outer regions retain directions.
+
+- Proton-like charge sum: +2/3 + 2/3 − 1/3 = +1.
+- Neutron-like charge sum: +2/3 − 1/3 − 1/3 = 0.
+- The proposed common closure gives one positional reference; it need not eliminate the internal directional relationships. A zero sum does not mean that all individual directions vanish.
+- The figure is a schematic section. Spherical extension is intended to preserve the relative directional and orthogonal relations, not to force every drawn planar arc into an independently measured physical sphere.
+
+The research question is whether an internal directional organization can account for composite closure and the proposed binding relation. Do not identify this internal relation with ordinary electrostatic attraction and repulsion, or treat the charge-ratio arithmetic as a derivation of the strong interaction, binding energies, confinement, or particle lifetimes.
+
+The article also distinguishes the proposed gravitational effect on the unfolding relation from the possible effect of a directional phase configuration on an otherwise directionally balanced background. The shared spherical-source geometry suggests comparing radial dependence; static fields need not be radiative emissions. In established ideal point-source models, the inverse-square dependence of the gravitational acceleration and electric field is distinct from the inverse-distance potential. Their shared geometry does not imply identical source laws or the same interaction.
+
+## Integrated concept map (2026-12-19)
+
+The map summarizes the research relationships rather than asserting a derivation of one physical phenomenon from another.
+
+```mermaid
+flowchart TD
+    A["Phase coordinate θ and relative phase Δθ"] --> B["Circle–hyperbola geometry"]
+    B --> C["Open background unfolding"]
+    A --> D["Rotational phase structure"]
+    C --> E["Spherical geometric representation"]
+    D --> F["Light: continuing open unfolding"]
+    D --> G["Matter: open–closed recurrence"]
+    E --> F
+    F --> H["Fixed emission event / growing wavefront radius"]
+    G --> I["Persistent center / relative center motion"]
+    G --> J["Closure duration and recurrence rate"]
+    J --> K["Candidate gravitational modification of background"]
+    D --> L["Relative phase direction selection"]
+    L --> M["Discrete directional ratios"]
+    M --> N["Shared closure / composite structure"]
+    N --> O["Remaining directional organization"]
+    O --> P["Candidate electromagnetic field relation"]
+    K -. "Geometry / distance comparison" .- P
+```
+
+**Two distinct changes:** temporal unfolding about a specified reference and displacement of a persistent material center relative to another reference. Spatial and temporal contributions can both alter measured phase; the observation alone need not reveal the underlying contribution uniquely.
+
+**Next verification:** separate geometric identities, standard physical comparisons, and proposed dynamics. Derive a measurable relation between recurrence and surrounding clock rate; derive a directional field relation and its source/gradient law; test whether shared closure produces a distinctive constraint beyond known charge ratios. Retain failed predictions and unresolved alternatives.
+
 ## Reading guidance
 
 - **Established:** circle–hyperbola identities, phase relations of ideal waves, and the special-relativistic interval.
 - **Geometric correspondence:** construction of Euclidean circles/spheres from curve points, the radius comparisons, and the conditional normalized radial density under the stated assumptions.
-- **Structural interpretation:** light as continuous open unfolding with a fixed emission origin, matter as repeated open–closed phase evolution, selection of an internal phase direction, and the hypothesis of reference-independent background unfolding.
+- **Structural interpretation:** light as continuous open unfolding with a fixed emission origin, matter as repeated open–closed phase evolution, selection of an internal phase direction, the hypothesis of reference-independent background unfolding, closure-frequency effects, center motion versus temporal unfolding, and shared composite closure.
 - **Open verification:** a physical law for reclosure and localization; independent predictions for clock-rate changes; the relation of the geometry to measured cosmological expansion; the physical mapping to charge; and the relation between time-accumulated density, phase interference, and quantum measurement.
 
 The progression of questions is part of the research record. Do not replace it with an assertion that the proposed interpretation has already been experimentally verified.
