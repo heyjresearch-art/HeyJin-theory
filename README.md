@@ -181,6 +181,16 @@ Re-expresses the same hyperbola `(tan θ, sec θ)` as a continuous polar path `R
 
 ---
 
+## Public Research Discussion — Are We Seeing Nature Correctly? (Velog)
+
+[우리는 자연을 제대로 보고 있을까?](https://velog.io/@qtioner/series/우리는-자연을-제대로-보고-있을까) is a public inquiry series by qtioner (J. San Park). The first five articles (2026-12-17–18) revisit ordinary spherical light propagation, construct spheres from hyperbolic and wave geometries, separate a fixed emission origin from changing wavefront radius, and compare continuous light unfolding with recurrent matter reclosure. The series extends the discussion of Paper 8 rather than replacing the published paper.
+
+[Read the English research synthesis, original article links, and development path](research-notes/2026-12-18-are-we-seeing-nature-correctly.md).
+
+**Spherical light propagation → Circle–hyperbola geometry → Phase difference → Wave/background comparison → Direction selection and matter reclosure**
+
+---
+
 ## Current Structural Research State
 
 ### Development path — from temporal-phase reversal to spherical extension (2026-11-05–15)
