@@ -53,6 +53,21 @@ The identities, geometric construction, and normalized relativistic mapping can 
 
 ---
 
+## Public Inquiry Series: Are We Seeing Nature Correctly?
+
+[Series research synthesis and original Velog articles](research-notes/2026-12-18-are-we-seeing-nature-correctly.md) — first five published installments, 2026-12-18. This is a source-linked explanation of the development path, supplementing Paper 8.
+
+The key distinctions introduced in the series are:
+
+- Separate motion of the emission center from the growing radius of an ideal spherical wavefront: r = cΔT in vacuum relative to the specified emission event. Constant phase is expressed by Δθₚ = kΔr − ωΔT = 0. This does not identify elapsed coordinate time with photon proper time.
+- Distinguish the phase coordinate θ from its components, the geometric time component t = sec θ from measured clock time T, and the cross-section radius |s| from the constructed sphere radius R = √(t² + s²).
+- For fixed geometric t > 0, R − t = s²/(R+t): the hyperbolic transverse component gives an increasing difference, whereas bounded periodic s gives an oscillatory difference with a decreasing upper envelope. Neither alone establishes acceleration as a function of measured time.
+- Opposite directional contributions with equal weights give (e^(+iθ) + e^(−iθ))/2 = cos θ; the imaginary parts cancel, not the full oscillation. The candidate reclosure mechanism selects an internal direction, while background progression continues. Direction selection is a proposed necessary condition of that mechanism, not an established universal physical law or sufficient condition.
+
+The source-linked note also records the next question motivated by the published paper: the very short light-like open interval of matter and the possible contribution of closed phase intervals to the observed accumulation of time. Use the paper's Compton-scale convention already given above, and distinguish a model reference interval from a measured clock-rate mechanism. The next blog installment has not been included as a published source.
+
+---
+
 ## Epistemic Principle: Observation as Multiple Projections
 
 HeyJin Theory distinguishes between an observed result and the underlying structure that produces it.
