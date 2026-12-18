@@ -55,7 +55,7 @@ The identities, geometric construction, and normalized relativistic mapping can 
 
 ## Public Inquiry Series: Are We Seeing Nature Correctly?
 
-[Series research synthesis and original Velog articles](research-notes/2026-12-18-are-we-seeing-nature-correctly.md) — first five published installments, 2026-12-18. This is a source-linked explanation of the development path, supplementing Paper 8.
+[Series research synthesis and original Velog articles](research-notes/2026-12-18-are-we-seeing-nature-correctly.md) — first six published installments, 2026-12-18. This is a source-linked explanation of the development path, supplementing Paper 8.
 
 The key distinctions introduced in the series are:
 
@@ -64,7 +64,8 @@ The key distinctions introduced in the series are:
 - For fixed geometric t > 0, R − t = s²/(R+t): the hyperbolic transverse component gives an increasing difference, whereas bounded periodic s gives an oscillatory difference with a decreasing upper envelope. Neither alone establishes acceleration as a function of measured time.
 - Opposite directional contributions with equal weights give (e^(+iθ) + e^(−iθ))/2 = cos θ; the imaginary parts cancel, not the full oscillation. The candidate reclosure mechanism selects an internal direction, while background progression continues. Direction selection is a proposed necessary condition of that mechanism, not an established universal physical law or sufficient condition.
 
-The source-linked note also records the next question motivated by the published paper: the very short light-like open interval of matter and the possible contribution of closed phase intervals to the observed accumulation of time. Use the paper's Compton-scale convention already given above, and distinguish a model reference interval from a measured clock-rate mechanism. The next blog installment has not been included as a published source.
+- The sixth article introduces the microscopic thought experiment and the Compton half-period reference scale. In the proposed model, matter shares the light-like open unfolding interval but repeatedly re-closes. If only open intervals contribute to the outward manifestation of time, the model's fraction is F = tₒ/(tₒ + t꜀); holding t꜀ fixed while reducing tₒ reduces F. Phase evolution continues and background time does not stop during closure.
+- Established relations provide a comparison: dτ/dt = √(1 − v²/c²) and Δθ = −(mc²/ℏ)Δτ along the free massive particle's classical path, using the stated phase convention. A derivation connecting F to measured relative clock rates (including the reference clock), and predictions about the physical open interval and reclosure, remain open. See [published article 6](https://velog.io/@qtioner/우리는-자연을-제대로-보고-있을까-물질도-빛처럼-퍼질까).
 
 ---
 
