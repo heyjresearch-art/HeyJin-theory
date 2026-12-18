@@ -55,7 +55,7 @@ The identities, geometric construction, and normalized relativistic mapping can 
 
 ## Public Inquiry Series: Are We Seeing Nature Correctly?
 
-[Series research synthesis and original Velog articles](research-notes/2026-12-18-are-we-seeing-nature-correctly.md) — first six published installments, 2026-12-18. This is a source-linked explanation of the development path, supplementing Paper 8.
+[Series research synthesis and original Velog articles](research-notes/2026-12-18-are-we-seeing-nature-correctly.md) — first seven published installments, 2026-12-18. This is a source-linked explanation of the development path, supplementing Paper 8.
 
 The key distinctions introduced in the series are:
 
@@ -66,6 +66,10 @@ The key distinctions introduced in the series are:
 
 - The sixth article introduces the microscopic thought experiment and the Compton half-period reference scale. In the proposed model, matter shares the light-like open unfolding interval but repeatedly re-closes. If only open intervals contribute to the outward manifestation of time, the model's fraction is F = tₒ/(tₒ + t꜀); holding t꜀ fixed while reducing tₒ reduces F. Phase evolution continues and background time does not stop during closure.
 - Established relations provide a comparison: dτ/dt = √(1 − v²/c²) and Δθ = −(mc²/ℏ)Δτ along the free massive particle's classical path, using the stated phase convention. A derivation connecting F to measured relative clock rates (including the reference clock), and predictions about the physical open interval and reclosure, remain open. See [published article 6](https://velog.io/@qtioner/우리는-자연을-제대로-보고-있을까-물질도-빛처럼-퍼질까).
+
+- The seventh article extends the microscope thought experiment from instantaneous spherical configurations to finite-time spatial accumulation. The 625 as attomicroscopy reference time scale is roughly 77,000 electron Compton periods (~8.09 × 10⁻²¹ s); this does not establish a measured internal recurrence.
+- Under ideal isotropic, constant-speed radial unfolding in an open Compton half-period and uniform time sampling, R = h/(2mc), dP = dr/R, and the normalized volume density is ρ(r) = 1/(4πRr²) for 0 < r < R. For r ≤ R/2, the model assigns 50% probability to 12.5% of the volume.
+- Compare the established spherical scalar-wave solution ψ(r,t) = [F(r − ct) + G(r + ct)]/r and the quantum probability expression ρ = |ψ|². The shared radial factor is a geometric correspondence. Distinguish time averaging from coherent amplitude superposition; the actual detector response, center singularity, reclosure dynamics, and mapping to quantum probabilities remain open. See [published article 7](https://velog.io/@qtioner/우리는-자연을-제대로-보고-있을까-확률은-물질이-존재하는-방식일까).
 
 ---
 
