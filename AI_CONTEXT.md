@@ -55,7 +55,7 @@ The identities, geometric construction, and normalized relativistic mapping can 
 
 ## Public Inquiry Series: Are We Seeing Nature Correctly?
 
-[Series research synthesis and original Velog articles](research-notes/2026-12-18-are-we-seeing-nature-correctly.md) — twelve published installments, updated 2026-12-19. This is a source-linked explanation of the development path, supplementing Paper 8.
+[Series research synthesis and original Velog articles](research-notes/2026-12-18-are-we-seeing-nature-correctly.md) — fourteen published installments, updated 2026-12-20. This is a source-linked explanation of the development path, supplementing Paper 8.
 
 The key distinctions introduced in the series are:
 
@@ -75,7 +75,7 @@ The key distinctions introduced in the series are:
 - Compare Lorentz invariance and relative rapidity φ_B − φ_A with the phase difference Δθₚ = kΔx − ωΔt of an ideal plane wave. When relating rapidity to circular phase, use sin θ_rel = tanh(φ_B − φ_A); do not equate the nonlinear relative-phase mapping with arbitrary subtraction of individual circular angles. Changing a reference does not change the physical emission event of an existing spherical wave.
 - Retain hyperbolic background geometry and wave-based light/matter structure as current candidate representations. Their shared reference-independence motivates comparison with homogeneous and isotropic cosmology; it does not establish a physical expansion law. Test the existing candidates first and consider additional structures when an observation or mathematical inconsistency reveals a limitation; do not assume these two exhaust possible forms. See [published article 8](https://velog.io/@qtioner/우리는-자연을-제대로-보고-있을까-마르지-않는-샘물-모든-곳이-중심이-될-수-있을까).
 
-### Integrated understanding after installments 9–12 (2026-12-19)
+### Integrated understanding after installments 9–14 (2026-12-20)
 
 The series clarifies two distinct relationships: **temporal unfolding about a specified center** and **relative displacement of a persistent material center**. These should be retained as an explicit conceptual distinction, not collapsed into a single label for motion.
 
@@ -87,15 +87,23 @@ The series clarifies two distinct relationships: **temporal unfolding about a sp
 | Matter | Candidate repeated open–closed internal evolution maintains a center; coordinate velocity of that center is v = dC/dT, relative to a chosen frame. |
 | Gravity | Candidate modification of the surrounding unfolding relation by the recurrence of closed intervals; compare the clock-rate and gradient laws independently. |
 | Charge and composite structure | Candidate direction selection, normalized ratios, and shared central closure with directional asymmetry remaining outside the center. |
-| Electromagnetic field | Candidate influence of retained directional phase relations on the background; distinguish internal composite binding from ordinary electromagnetic interaction. |
+| Electric field | Candidate influence of signed directional imbalance on the background; distinguish static field from radiation and internal composite binding from electric force. |
+| Reference sphere | Model radius r₀ = h/(2mc) (Compton half-wavelength); not a measured particle radius or circumference. Conserved isotropic Q gives σ(r) = Q/(4πr²). |
+| Acceleration | In one fixed inertial frame, v/c = sin Δθ and a = c cos Δθ · d(Δθ)/dt; Δθ describes the relative-motion state, not internal wave phase. |
 
 For the standard wave-phase convention, Δθₚ = k·Δx − ωΔT. If x denotes a specified material center, k·ΔC describes the displacement contribution; for spherical light, Δr is the changing wavefront radius relative to the emission event. The two are not interchangeable. Temporal phase evolution at a fixed position does not negate light's spatial propagation. The phase velocity of a wave and the velocity of a material center must remain conceptually distinct.
 
 The working closure comparison holds t꜀ fixed while changing tₒ, so F = tₒ/(tₒ + t꜀) and the closure frequency 1/(tₒ + t꜀) change. This is a modeling comparison, not yet a mass law; reconcile it with the prior conditional electron-scale estimate. A conserved amount distributed over a sphere gives a 1/r² surface density. This motivates a comparison of gravitational and electromagnetic field falloff without equating the two interactions or deriving either source law.
 
-The charge-ratio geometry and shared closure in Paper 7 (see §6A here) motivate the question of how fractional directional configurations could form a common center. The residual internal directions can remain even when their normalized sum is zero. The relation to composite binding and external electromagnetic fields is a research candidate, not a confirmed force law.
+The charge-ratio geometry and shared closure in Paper 7 (see §6A here) motivate the question of how fractional directional configurations could form a common center. The same normalized sum can hide different internal directions, including in a neutral configuration. The updated article 12 emphasizes continuous directional relationships along a closed path, not merely the sum. A fractional ratio has not been shown to prevent independent closure; the relation to color charge, confinement, and external electric fields remains a research candidate.
 
-**Development path:** phase coordinate → circle/hyperbola → background unfolding → light or recurrent matter → center relations and time manifestation → gravitational relation; phase direction → discrete ratios → shared closure → remaining direction → candidate electromagnetic relation.
+In article 13, distinguish the proposed time-manifestation contribution from signed directional imbalance. In the weak static Schwarzschild limit, dτ/dt ≈ 1 − GM/(rc²) and gᵣ ≈ −c² d(dτ/dt)/dr. Conserved spherical surface density is proportional to 1/r², but neither source law is derived by that identity alone. Electric neutrality removes the net-charge monopole, not all local or higher-multipole relations or gravity.
+
+Article 14 uses the existing relativistic relations v/c = sin Δθ, dτ/dt = cos Δθ, γ = sec Δθ, and p/(mc) = tan Δθ in a fixed inertial frame. Combined with p = ℏk and r₀ = πℏ/(mc), these give kr₀ = π tan Δθ. Diffraction comparisons test the standard momentum–wavelength relation, not the proposed physical center geometry. Relative rapidities compose; circular state coordinates generally do not add. At the selected light-emission origin x = 0, θₚ = −ωt; this does not delete kx from an electromagnetic wave elsewhere. The physical distinction proposed is wavefront expansion about an emission event versus displacement of a recurrently maintained material center; for material wave packets the usual group velocity dω/dk remains valid.
+
+**Development path:** phase coordinate → circle/hyperbola → background unfolding → light or recurrent matter → center relations and time manifestation → gravitational relation; phase direction → discrete ratios → shared closure → remaining direction → candidate electric field relation; conserved spherical surface density → compare distinct field gradients; relative motion → change in relative state (acceleration) → the light/matter center distinction.
+
+**Research stance (2026-12-20):** The fourteen articles complete this explanatory cycle, not experimental confirmation of the full model. The purpose is to convey a fresh viewpoint and invite independent inquiry, not to defend a theory at all costs. Acknowledge existing gaps, correct actual errors, and learn from criticism. Continue when meaningful new questions emerge.
 
 [Read the integrated concept map, article-by-article discussion, and open verification questions](research-notes/2026-12-18-are-we-seeing-nature-correctly.md#integrated-concept-map-2026-12-19).
 
