@@ -1,7 +1,7 @@
 # Are We Seeing Nature Correctly? — Phase, Spacetime, Light, Matter, Gravity, and Charge
 
 **Source:** J. San Park (qtioner), [우리는 자연을 제대로 보고 있을까?](https://velog.io/@qtioner/series/우리는-자연을-제대로-보고-있을까), Velog, 2026-12-17–19.  
-**Status:** twelve published articles as of 2026-12-19 (original synthesis created 2026-12-18 and extended 2026-12-19). English research synthesis, not a verbatim translation or a new paper.  
+**Status:** fourteen published articles as of 2026-12-19 (original synthesis created 2026-12-18; updated through 2026-12-20, including the clarification to article 12). English research synthesis, not a verbatim translation or a new paper.  
 **Primary research:** [Spherical Extension of Phase Unfolding: Geometric Structures of Spacetime, Light, and Matter](https://doi.org/10.5281/zenodo.24248601) (2026-11-15, v1.0).  
 **Development history:** [Temporal Phase Reversal and the Localized Structure of Matter](2026-11-05-temporal-phase-reversal-and-spherical-localization.md).
 
@@ -9,7 +9,7 @@
 
 The series starts from an observable phenomenon that is often taken for granted: light from an ideal isotropic point source spreads on spherical wavefronts, unlike a finite set of separated projectiles. Rather than starting with an assumed material carrier or treating the observed radius as a displacement of the emission center, the articles investigate the relation between temporal progression, spatial representation, and the phase structure.
 
-**Spherical light propagation → circle–hyperbola geometry → phase difference → wave/background comparison → direction selection and matter reclosure → short open intervals and observable time → finite temporal resolution and spatial density → reference independence of unfolding → gravitational modification → center motion versus temporal unfolding → direction selection → shared closure and remaining direction**
+**Spherical light propagation → circle–hyperbola geometry → phase difference → wave/background comparison → direction selection and matter reclosure → short open intervals and observable time → finite temporal resolution and spatial density → reference independence of unfolding → gravitational modification → center motion versus temporal unfolding → direction selection → shared closure and remaining direction → gravitational and electric field comparison → acceleration and center-motion freedom**
 
 The sequence preserves how the question developed. Established wave and relativistic equations serve as reference relations; the proposed structural interpretation remains open to independent evaluation.
 
@@ -140,7 +140,7 @@ The common feature investigated is the preservation of relational structure when
 
 ### 9. How does gravity affect the unfolding of time?
 
-중력은 어떻게 시간의 전개에 영향을 주는가? — [article series, installment 9](https://velog.io/@qtioner/series/우리는-자연을-제대로-보고-있을까).
+[중력은 어떻게 시간의 전개에 영향을 주는가?](https://velog.io/@qtioner/우리는-자연을-제대로-보고-있을까-중력은-어떻게-시간의-전개에-영향을-주는가)
 
 The inexhaustible-spring analogy changes the question from "what fills space?" to "how does the presence of matter modify the surrounding unfolding relation?" A material center repeatedly experiences open and closed phase intervals, whereas the background is continuously open in the model.
 
@@ -181,11 +181,46 @@ The original Figures 5 and 6 in *Phase Directions after Unfolding and the Emerge
 - The proposed common closure gives one positional reference; it need not eliminate the internal directional relationships. A zero sum does not mean that all individual directions vanish.
 - The figure is a schematic section. Spherical extension is intended to preserve the relative directional and orthogonal relations, not to force every drawn planar arc into an independently measured physical sphere.
 
-The research question is whether an internal directional organization can account for composite closure and the proposed binding relation. Do not identify this internal relation with ordinary electrostatic attraction and repulsion, or treat the charge-ratio arithmetic as a derivation of the strong interaction, binding energies, confinement, or particle lifetimes.
+**Clarification added to article 12:** the same total directional sum can arise from different internal configurations. Closure and stability therefore concern how phase directions remain related along a closed path, not the sum alone. A common center is a candidate way to maintain these relations together. A fractional directional ratio has not been shown to prevent independent closure. The question is whether internal directional organization can account for composite closure and binding, and whether it has a correspondence to color charge in the established strong interaction. Do not treat the arithmetic as a derivation of confinement, binding energies, or particle lifetimes. See the [Particle Data Group quark model review](https://pdg.lbl.gov/2022/reviews/rpp2022-rev-quark-model.pdf).
 
 The article also distinguishes the proposed gravitational effect on the unfolding relation from the possible effect of a directional phase configuration on an otherwise directionally balanced background. The shared spherical-source geometry suggests comparing radial dependence; static fields need not be radiative emissions. In established ideal point-source models, the inverse-square dependence of the gravitational acceleration and electric field is distinct from the inverse-distance potential. Their shared geometry does not imply identical source laws or the same interaction.
 
+### 13. How are gravitational and electric fields different?
+
+[중력장과 전기장은 무엇이 다를까?](https://velog.io/@qtioner/우리는-자연을-제대로-보고-있을까-중력장과-전기장은-무엇이-다를까)
+
+Both ideal spherical source fields have inverse-square radial dependence in the relevant static limit. In the model, the maximum outward extent of a matter phase's open interval defines a reference sphere of **radius**, not circumference:
+
+r₀ = λ꜀/2 = h/(2mc) = c/(2f꜀), with f꜀ = mc²/h.
+
+This is a Compton-scale model reference, not a measured particle radius. If a quantity Q is conserved and spread uniformly on successive spherical surfaces, Q = 4πr₀²σ₀ = 4πr²σ(r), so σ(r) = σ₀(r₀/r)². This conditional geometric identity is independent of what Q represents physically.
+
+- **Gravity:** in the weak, static Schwarzschild field, the clock-rate ratio of stationary observers relative to infinity is dτ/dt ≈ 1 − GM/(rc²). Its radial gradient gives the weak-field relation gᵣ ≈ −c² d(dτ/dt)/dr = −GM/r². The proposed source is a contribution to the manifestation of time associated with recurrent closure, not the clock-rate deficit itself. Integrating the inverse-square gradient from infinity to r yields the inverse-distance clock-rate deficit.
+- **Electric field:** a signed directional imbalance that is conserved over the model's spherical surfaces would have an inverse-square density. A connection to the actual electric field Eᵣ = kₑq/r², including its sign, units and source law, is a candidate correspondence rather than a derivation.
+- Cancellation of net electric charge removes its monopole field, not necessarily local directional organization or higher electric multipoles. It does not eliminate mass-energy or gravity. The Compton reference radius does not determine electric charge.
+
+Both candidates share the same geometric distribution, with physically distinct source quantities. Their conservation, coupling constants, and quantitative maps to measured fields remain open.
+
+### 14. What changes during acceleration?
+
+[가속은 무엇이 변화하는 것일까?](https://velog.io/@qtioner/우리는-자연을-제대로-보고-있을까-가속은-무엇이-변화하는-것일까)
+
+In a fixed inertial frame for one-dimensional motion, use the normalized special-relativistic state coordinate Δθ defined by v/c = sin Δθ, dτ/dt = cos Δθ (on the physical branch), γ = sec Δθ and p/(mc) = tan Δθ. It is distinct from the ordinary wave phase θₚ = kx − ωt. Differentiating the existing velocity relation gives a = c cos Δθ · d(Δθ)/dt. Uniform motion preserves the relative state; acceleration changes it. Changing inertial frames requires rapidity composition, not simple addition of these circular state coordinates.
+
+Combining the established relations p = ℏk and p = mc tan Δθ with the model reference radius r₀ = πℏ/(mc) gives kr₀ = π tan Δθ. The article compares three electron-diffraction examples (54, 3,000 and 5,000 V); their measured-wavelength and voltage-based calculations differ by roughly 1–2%. This compares standard momentum and wavelength relations, not independent evidence of a physical particle boundary or internal reclosure. The discrepancy cannot distinguish a proposed internal-phase effect from measurement uncertainty.
+
+The inquiry now returns to the first article:
+
+- **Light:** a specified emission event remains the origin of its expanding ideal spherical wavefront. An outward wavefront position changes with elapsed coordinate time; later motion of the source does not translate the already emitted sphere. At the chosen emission origin x = 0 the convention gives θₚ = −ωt; this does not remove the spatial wave term elsewhere. The null interval c²(Δt)² − |Δr|² = 0 is preserved by Lorentz transformations. Source-origin independence alone is not a proof of invariant light speed.
+- **Matter:** recurrent internal phase reclosure is the proposed means of retaining a structural center. Its location may change relative to the background or another center. The ordinary material wave's k and ω remain related; its group velocity is dω/dk. Whether internal oscillation and center translation can be separated dynamically is an open question.
+
+In the research perspective, **light has the freedom to unfold its wave; matter, whose wave is proposed to be recurrently confined, has the freedom to move its structural center.** This is the interpretation that closes the present inquiry cycle, not a new experimentally established distinction between all light and matter states.
+
+**Further verification:** independent center dynamics and reclosure, phase contributions in measured wave packets, and the relationship between the field-gradient and acceleration descriptions. The inquiry need not add a new structural hypothesis merely to extend the series.
+
 ## Integrated concept map (2026-12-19)
+
+*Extended through articles 13–14 and the clarification of article 12 on 2026-12-20.*
 
 The map summarizes the research relationships rather than asserting a derivation of one physical phenomenon from another.
 
@@ -207,12 +242,19 @@ flowchart TD
     M --> N["Shared closure / composite structure"]
     N --> O["Remaining directional organization"]
     O --> P["Candidate electromagnetic field relation"]
-    K -. "Geometry / distance comparison" .- P
+    E --> Q["Reference sphere: Compton half-wavelength radius"]
+    Q --> R["Conditional conserved surface density: 1/r²"]
+    R -. "Clock-rate gradient" .-> K
+    R -. "Directional imbalance" .-> P
+    K -. "Shared geometry, distinct source laws" .- P
+    I --> S["Relative-motion coordinate Δθ: v/c = sin Δθ"]
+    S --> T["Uniform motion vs change of Δθ (acceleration)"]
+    H -. "Wavefront expansion ≠ center translation" .- I
 ```
 
 **Two distinct changes:** temporal unfolding about a specified reference and displacement of a persistent material center relative to another reference. Spatial and temporal contributions can both alter measured phase; the observation alone need not reveal the underlying contribution uniquely.
 
-**Next verification:** separate geometric identities, standard physical comparisons, and proposed dynamics. Derive a measurable relation between recurrence and surrounding clock rate; derive a directional field relation and its source/gradient law; test whether shared closure produces a distinctive constraint beyond known charge ratios. Retain failed predictions and unresolved alternatives.
+**Next verification:** separate geometric identities, standard physical comparisons, and proposed dynamics. Derive a measurable relation between recurrence and surrounding clock rate, a directional field source/gradient law, a shared-closure constraint beyond charge arithmetic, and independent dynamics for internal phase versus center displacement. Retain failed predictions and unresolved alternatives.
 
 ## Reading guidance
 
@@ -221,6 +263,6 @@ flowchart TD
 - **Structural interpretation:** light as continuous open unfolding with a fixed emission origin, matter as repeated open–closed phase evolution, selection of an internal phase direction, the hypothesis of reference-independent background unfolding, closure-frequency effects, center motion versus temporal unfolding, and shared composite closure.
 - **Open verification:** a physical law for reclosure and localization; independent predictions for clock-rate changes; the relation of the geometry to measured cosmological expansion; the physical mapping to charge; and the relation between time-accumulated density, phase interference, and quantum measurement.
 
-The progression of questions is part of the research record. Do not replace it with an assertion that the proposed interpretation has already been experimentally verified.
+The progression of questions is part of the research record. The fourteen articles complete a coherent inquiry cycle, not physical validation of the full model. The objective is to convey a new perspective, not defend it against every objection. Preserve limitations and meaningful questions openly, correct demonstrated errors, and welcome independent learning and verification. Further research should follow a good question rather than add material solely to extend or defend the framework.
 
 **License:** CC BY-NC 4.0, consistent with the repository's [LICENSE](../LICENSE). See [PROVENANCE.md](../PROVENANCE.md) for source and transformation attribution.
