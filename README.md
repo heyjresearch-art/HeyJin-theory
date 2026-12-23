@@ -169,6 +169,31 @@ Rather than replacing existing security mechanisms, the framework organizes data
 
 This applied study is maintained separately from the Phase Series: it uses the broader structure-first research method, but it is not presented as a physical consequence of Phase Unfolding Theory.
 
+
+### Sustainable Cooperation and Judgment Criteria in AI Agents: Model Capability and Human-Supplied Conditions in GovSim
+
+**Paper & Research Archive**  
+**J. San Park, 2026**  
+**Zenodo Concept DOI:** [10.5281/zenodo.25549648](https://doi.org/10.5281/zenodo.25549648)  
+**Published version v1 (2026-12-23):** [10.5281/zenodo.25549649](https://doi.org/10.5281/zenodo.25549649)
+
+This study examines how model capability and human-supplied information affect cooperative behavior and judgment in the fishing scenario of GovSim. Across four experimental phases and 50 simulation runs, it compares reference conditions with mutual stability principles, research-manuscript context, methodological background from HeyJin Theory, explicit judgment rules, and preliminary rehearsal.
+
+The research distinguishes a successful action from the soundness of the judgment underlying it. The subsequent model sustained the shared resource under all ten conditions, including the baseline, while some stored-memory errors remained. Because performance reached the same sustainable outcome in a task with a mathematically derivable answer, the independent effects of the supplied research materials could not be established.
+
+The research direction is:
+
+**Model Capability + Human-Supplied Context → Judgment and Verification → Cooperative Behavior**
+
+The Zenodo record contains:
+
+- **Research Paper (PDF)** — experimental design, results, representative agent dialogues, and discussion.
+- **Research Archive (ZIP)** — experimental logs, configurations, execution code, analytical records, and supporting research materials.
+
+The study is an applied extension of the broader relational research method. It does not establish the physical validity of Phase Unfolding Theory or demonstrate that the theoretical context independently improves agent judgment. Future research will examine judgment under competing objectives and situations without a single predetermined answer, including how agents identify uncertainty or conflicts and communicate them to humans.
+
+The Concept DOI identifies the research package across future versions.
+
 ---
 
 ## Geometric Research Notes
