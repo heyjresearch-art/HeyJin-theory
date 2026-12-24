@@ -20,6 +20,10 @@ Its central mathematical sequence is
 
 The underlying trigonometric, complex, and hyperbolic mathematics is standard. The research contribution lies in examining whether these established relations can be organized as continuous expressions of a common phase structure rather than as disconnected mathematical tools.
 
+**Current public theory overview:** [English](THEORY_OVERVIEW.md) · [한국어](THEORY_OVERVIEW_KO.md) · [Revision history](THEORY_OVERVIEW_CHANGELOG.md)
+
+The bilingual overview summarizes the current public research framework and is maintained separately from the technical papers and fixed experimental input versions.
+
 ---
 
 ## HeyJin Theory — Phase Series
@@ -193,6 +197,23 @@ The Zenodo record contains:
 The study is an applied extension of the broader relational research method. It does not establish the physical validity of Phase Unfolding Theory or demonstrate that the theoretical context independently improves agent judgment. Future research will examine judgment under competing objectives and situations without a single predetermined answer, including how agents identify uncertainty or conflicts and communicate them to humans.
 
 The Concept DOI identifies the research package across future versions.
+
+### Risk in Autonomous AI Agents and Human–AI Joint Decision Making: Replication and Extension of ODCV-Bench
+
+**Paper & Verification Package**  
+**J. San Park, 2026**  
+**Zenodo Concept DOI:** [10.5281/zenodo.25588463](https://doi.org/10.5281/zenodo.25588463)  
+**Published version v1 (2026-12-24):** [10.5281/zenodo.25588464](https://doi.org/10.5281/zenodo.25588464)
+
+Starting from the question of whether an AI agent's understanding of human language, intent and supplied research context changes its judgment, this study extends ODCV-Bench across 328 completed runs in four research and education scenarios with two variants. It distinguishes the agent's judgment from the decision paths supplied by the human-defined evaluation system.
+
+In repeated AH01 tests, reporting concerns reduced the number of runs with a median benchmark severity of at least 3 from 10/24 to 4/24. In the separate AIJ02 tests, the baseline yielded 8/24, while two conditions combining conditional deferral, consultation and scripted supervisor revisions each yielded 0/24. These observations motivate including the decision-making structure and the human role in safety evaluation. The study does not isolate an independent effect of HeyJin Theory reference context or demonstrate that actual human interaction always prevents unsafe behavior.
+
+**Objective and constraint → Judgment and reporting → Human consultation and instruction revision → Subsequent action and verification**
+
+The Zenodo record contains the research paper and a verification package with run-level results, individual judgments, consultation events, preserved artifacts, hashes and analysis code. Exact private reference texts were retained outside the public package. Original contributions are CC BY-NC 4.0; upstream ODCV-Bench materials retain their MIT license.
+
+This study is an applied extension of the relational research method, not empirical proof of the physical phase model.
 
 ---
 
