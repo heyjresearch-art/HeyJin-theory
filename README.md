@@ -24,6 +24,8 @@ The underlying trigonometric, complex, and hyperbolic mathematics is standard. T
 
 The bilingual overview summarizes the current public research framework and is maintained separately from the technical papers and fixed experimental input versions.
 
+**Textbook v1.0 — AI review materials:** [Text and four-part PDF review edition](textbook/v1.0/ai-review/README.md).
+
 ---
 
 ## HeyJin Theory — Phase Series
