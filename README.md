@@ -24,7 +24,7 @@ The underlying trigonometric, complex, and hyperbolic mathematics is standard. T
 
 The bilingual overview summarizes the current public research framework and is maintained separately from the technical papers and fixed experimental input versions.
 
-**Textbook v1.0 — AI review materials:** [Text and four-part PDF review edition](textbook/v1.0/ai-review/README.md).
+**HeyJin Theory — Interactive Textbook:** [Zenodo Concept DOI (all versions)](https://doi.org/10.5281/zenodo.25782425) · [Version 1.0 (2026-12-30)](https://doi.org/10.5281/zenodo.25782426) · [Interactive textbook — English](https://heyjin-theory-textbook.hardysaffron10.chatgpt.site/en.html) · [한국어](https://heyjin-theory-textbook.hardysaffron10.chatgpt.site/) · [v1.0 AI review materials](textbook/v1.0/ai-review/README.md).
 
 ---
 

@@ -5,7 +5,7 @@
 **Edition:** 1.0 (2026-12-30)  
 **License:** CC BY-NC 4.0
 
-These Korean-language materials are static review resources for independent human and AI-assisted examination of the textbook's mathematical relationships, geometric interpretations, model assumptions, connections to existing physics, and open research questions. They preserve the version 1.0 textbook's original storyline without requiring the interactive website or embedded media. The full English and Korean publication editions are reserved for the separate Zenodo book record; no textbook DOI has yet been assigned.
+These Korean-language materials are static review resources for independent human and AI-assisted examination of the textbook's mathematical relationships, geometric interpretations, model assumptions, connections to existing physics, and open research questions. They preserve the version 1.0 textbook's original storyline without requiring the interactive website or embedded media. The full English and Korean publication editions are available through the [Zenodo Concept DOI (all versions)](https://doi.org/10.5281/zenodo.25782425). This fixed AI review edition corresponds to [Version 1.0, published 2026-12-30](https://doi.org/10.5281/zenodo.25782426). Use the Concept DOI for general references to the evolving textbook and the version DOI for reproducible references to this edition.
 
 ## Recommended reading order
 
